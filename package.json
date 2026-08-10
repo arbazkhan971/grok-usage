@@ -1,0 +1,43 @@
+{
+  "name": "grok-usage",
+  "version": "1.0.0",
+  "description": "Analyze Grok Build / Grok CLI token usage and costs from local session data (ccusage-style)",
+  "type": "module",
+  "bin": {
+    "grok-usage": "./bin/grok-usage.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/grok-usage.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "grok-cli",
+    "grok-build",
+    "token-usage",
+    "ccusage",
+    "cli",
+    "cost",
+    "usage"
+  ],
+  "author": "arbazkhan971",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arbazkhan971/grok-usage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arbazkhan971/grok-usage/issues"
+  },
+  "homepage": "https://github.com/arbazkhan971/grok-usage#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
